@@ -1,0 +1,3 @@
+- [ ] Waiting: provider/user data export from Manus and provider photos
+- [x] Apply approved homepage text and centered counters from the document.
+- [x] Search providers by name, phone, area, description and assigned services after two characters; test and verify.
